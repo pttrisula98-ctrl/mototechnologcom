@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Debt snowball vs avalanche calculator | costbudgetting</title><meta name="description" content="Compare payoff time and estimated interest for up to three debts.">
+<link rel="canonical" href="https://www.costbudgetting.com/tools/debt-payoff">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/topics.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6127904651382365"
+     crossorigin="anonymous"></script>
+</head><body><header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">CB</span>
+        <span data-i18n="brand">costbudgetting</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+        <a href="/lessons" data-nav="lessons" data-i18n="nav_guides">Guides</a>
+        <a href="/lessons?cat=budgeting" data-i18n="filter_budgeting">Budgeting</a>
+        <a href="/lessons?cat=debt" data-i18n="filter_debt">Debt</a>
+        <a href="/tools">Calculators</a>
+        <a href="/about" data-nav="about" data-i18n="nav_about">About</a>
+        <a href="/contact" data-nav="contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      
+    </div>
+  </header>
+<main class="wrap"><h1>Debt snowball vs avalanche calculator</h1><p class="lead">Compare payoff time and estimated interest for up to three debts.</p><div class="card form-stack"><fieldset><legend>Debt A</legend><div class="field"><label for="bA">Balance</label><input id="bA" type="number" min="0" step="any" value="500"></div><div class="field"><label for="rA">Yearly interest rate (%)</label><input id="rA" type="number" min="0" step="any" value="18"></div><div class="field"><label for="mA">Minimum payment</label><input id="mA" type="number" min="0" step="any" value="25"></div></fieldset><fieldset><legend>Debt B</legend><div class="field"><label for="bB">Balance</label><input id="bB" type="number" min="0" step="any" value="2000"></div><div class="field"><label for="rB">Yearly interest rate (%)</label><input id="rB" type="number" min="0" step="any" value="27"></div><div class="field"><label for="mB">Minimum payment</label><input id="mB" type="number" min="0" step="any" value="60"></div></fieldset><fieldset><legend>Debt C</legend><div class="field"><label for="bC">Balance</label><input id="bC" type="number" min="0" step="any" value="3000"></div><div class="field"><label for="rC">Yearly interest rate (%)</label><input id="rC" type="number" min="0" step="any" value="10"></div><div class="field"><label for="mC">Minimum payment</label><input id="mC" type="number" min="0" step="any" value="90"></div></fieldset><div class="field"><label for="pay">Total monthly payment</label><input id="pay" type="number" min="0" step="any" value="300"></div><p class="lead" id="out" aria-live="polite"></p></div><div class="card prose"><p>Estimate with fixed rates, monthly interest and no new borrowing or fees. Set a balance to 0 if unused. Read <a href="/lesson/snowball-or-avalanche">how the methods differ</a>.</p></div></main>
+<footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Legal">
+        <a href="/editorial" data-nav="editorial" data-i18n="nav_editorial">Editorial Policy</a>
+        <a href="/privacy" data-nav="privacy" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="/terms" data-nav="terms" data-i18n="nav_terms">Terms of Use</a>
+        <a href="/disclaimer" data-nav="disclaimer" data-i18n="nav_disclaimer">Disclaimer</a>
+      </nav>
+      <p data-i18n="footer_disclaimer">Educational content only. Not financial advice.</p>
+    </div>
+  </footer>
+<script>const n=id=>Math.max(0,Number(document.getElementById(id).value)||0),fmt=x=>x.toLocaleString('en',{maximumFractionDigits:2}),out=document.getElementById('out');
+function sim(d,pay,key){d=d.map(x=>({...x})).sort(key);let months=0,int=0;
+while(d.some(x=>x.b>0.005)){if(++months>600)return null;let left=pay;
+for(const x of d){const i=x.b*x.r/1200;x.b+=i;int+=i}
+for(const x of d){const p=Math.min(x.m,x.b,left);x.b-=p;left-=p}
+for(const x of d){const p=Math.min(x.b,left);x.b-=p;left-=p}}
+return{months,int}}
+function run(){const d=['A','B','C'].map(k=>({b:n('b'+k),r:n('r'+k),m:n('m'+k)})).filter(x=>x.b>0),pay=n('pay'),min=d.reduce((s,x)=>s+Math.min(x.m,x.b),0);
+if(pay<min){out.textContent='Monthly payment must be at least '+fmt(min);return}
+const show=(name,s)=>name+': '+(s?s.months+' months, about '+fmt(s.int)+' interest':'not paid off within 50 years');
+out.textContent=show('Snowball',sim(d,pay,(a,b)=>a.b-b.b))+' | '+show('Avalanche',sim(d,pay,(a,b)=>b.r-a.r))}
+document.addEventListener('input',run);run();</script></body></html>

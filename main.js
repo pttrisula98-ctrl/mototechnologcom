@@ -607,7 +607,7 @@ function setupLinks() {
     const link = e.target.closest('a[href]');
     if (!link || link.target || link.hasAttribute('download')) return;
     const href = link.getAttribute('href');
-    if (!href.startsWith('/')) return;
+    if (!href.startsWith('/') || href.startsWith('/tools')) return;
     e.preventDefault();
     navigate(href);
   });
