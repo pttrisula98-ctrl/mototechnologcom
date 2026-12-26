@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://www.costbudgetting.com/sitemap.xml
+Sitemap: https://costbudgetting.com/sitemap.xml

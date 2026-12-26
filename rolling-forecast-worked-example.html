@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="alternate icon" href="/favicon.png"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rolling Forecast: Updating a Budget Without Hiding the Miss | Cost Budgeting</title><meta name="robots" content="index,follow"><meta property="og:type" content="article"><meta property="og:url" content="https://costbudgetting.com/rolling-forecast-worked-example.html"><meta property="og:image" content="https://costbudgetting.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="Cost Budgeting"><meta property="og:title" content="Rolling Forecast: Updating a Budget Without Hiding the Miss"><meta property="og:description" content="Keep the approved budget, forecast the next four quarters from drivers and explain what changed."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E📊%3C/text%3E%3C/svg%3E"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"><meta name="description" content="Keep the approved budget, forecast the next four quarters from drivers and explain what changed."><link rel="canonical" href="https://costbudgetting.com/rolling-forecast-worked-example.html"><meta name="google-adsense-account" content="ca-pub-6127904651382365"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6127904651382365" crossorigin="anonymous"></script><style>
+:root{--bg:#f4f4f4;--card:#fff;--text:#222;--muted:#666;--line:#e3e3e3;--accent:#c83c00}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--card:#1f1f1f;--text:#eee;--muted:#aaa;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 "Source Sans 3",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--accent);position:sticky;top:0;z-index:20}
+.bar{max-width:967px;margin:auto;display:flex;gap:20px;align-items:center;padding:0 16px;height:52px;color:#fff;overflow-x:auto}
+.logo{font-weight:700;font-size:20px;margin-right:auto;white-space:nowrap}
+.bar a{font-weight:600;white-space:nowrap}
+main{max-width:967px;margin:20px auto;padding:0 16px}
+.sec{font-size:18px;margin:0 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);position:relative}
+.sec::after{content:"";position:absolute;left:0;bottom:-2px;width:60px;height:2px;background:var(--accent)}
+.top{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:16px;margin-bottom:28px}
+@media(max-width:900px){.top{grid-template-columns:1fr}}
+.tr{display:flex;gap:12px;background:var(--card);margin-bottom:10px}
+.th{width:88px;min-height:84px;flex:none;display:grid;place-items:center;font-size:30px;position:relative}
+.num{position:absolute;left:0;bottom:0;background:var(--accent);color:#fff;width:24px;height:24px;text-align:center;font-size:13px;font-weight:700}
+.tr div:last-child{padding:6px 8px 6px 0;font-weight:700;font-size:15px;line-height:1.3}
+.hero,.mini{position:relative;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;overflow:hidden;margin-bottom:10px}
+.hero{min-height:400px}.mini{min-height:195px}
+.em{position:absolute;top:24px;right:24px;font-size:100px;opacity:.9}.mini .em{font-size:36px;top:14px;right:14px}
+.hero h2{font-size:32px;line-height:1.15;margin:10px 0}.mini h3{font-size:18px;line-height:1.25;margin:8px 0}
+.hero p{margin:0 0 8px;font-size:16px;color:#f1f1f1}
+.tag{background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:1px 10px;width:fit-content;display:inline-block}
+.meta{font-size:13px;color:var(--muted)}.hero .meta,.mini .meta{color:#eee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-bottom:28px}
+.card{background:var(--card)}
+.img{height:150px;display:grid;place-items:center;font-size:56px;position:relative}
+.img .tag{position:absolute;left:12px;bottom:12px;font-size:12px}
+.tx{padding:12px}.tx h3{font-size:17px;line-height:1.3;margin:0 0 8px}
+.tx p{margin:0 0 8px;font-size:15px;color:var(--muted);line-height:1.5}
+.card:hover h3,.tr:hover,.mini:hover h3,.hero:hover h2{text-decoration:underline}
+.full{background:var(--card);padding:28px;max-width:780px;margin:auto}
+.full h1{font-size:34px;line-height:1.2;margin:10px 0}
+.full h2{font-size:23px;line-height:1.3;margin:28px 0 8px}
+.full .img{height:220px;margin:16px 0}
+.full p,.full li{margin:0 0 1em}
+.full ul,.full ol{padding-left:22px;margin:0 0 1em}
+.full li{margin-bottom:.45em}
+.full a.b,.full p a,.full li a{color:var(--accent);font-weight:700}
+.crumbs{font-size:14px;color:var(--muted)}
+.note{border-left:4px solid var(--accent);padding:8px 14px;background:var(--bg);font-size:14px;color:var(--muted)}
+.related{max-width:780px;margin:28px auto 0}
+.ad{max-width:780px;margin:24px auto}
+.lead{font-size:19px;color:var(--muted)}
+footer{background:#111;color:#bbb;margin-top:40px;padding:28px 16px;text-align:center;font-size:14px}
+footer a{margin:0 10px;color:#fff;white-space:nowrap;line-height:2}
+
+.full table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:15px;display:block;overflow-x:auto}.full th,.full td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.full th{background:var(--bg);font-weight:700}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Rolling Forecast: Updating a Budget Without Hiding the Miss", "description": "Keep the approved budget, forecast the next four quarters from drivers and explain what changed.", "datePublished": "2026-12-26", "author": {"@type": "Person", "name": "Rudiansyah Putra"}, "mainEntityOfPage": "https://costbudgetting.com/rolling-forecast-worked-example.html"}</script></head><body><header><div class="bar"><a class="logo" href="index.html">Cost Budgeting</a><a href="cost-basics.html">Cost Basics</a><a href="estimating.html">Estimating</a><a href="budgeting.html">Budgeting</a><a href="about.html">About</a></div></header><main><article class="full"><div class="crumbs"><a class="b" href="index.html">Home</a> › <a class="b" href="budgeting.html">Budgeting</a></div><span class="tag" style="display:block;margin-top:14px">Budgeting</span><h1>Rolling Forecast: Updating a Budget Without Hiding the Miss</h1><div class="meta">By Rudiansyah Putra · Published December 26, 2026 · 5 min read</div><div class="img" style="background:linear-gradient(135deg,#0f766e,#5eead4)">🔄</div><p>An annual budget is written once. The business it describes keeps changing. A rolling forecast adds a fresh view at regular points, always looking the same distance ahead. It does not erase the budget. The budget records what was approved; the forecast says what you now expect. All figures here are hypothetical.</p>
+<h2>The starting point</h2>
+<p>A small workshop budgets $20,000 a month, or $240,000 a year: $8,000 of fixed cost plus $30 for each of 400 units.</p>
+<p>In the first quarter it planned 1,200 units and $60,000. It actually made 1,350 units and spent $66,000.</p>
+<h2>Why subtraction is not a forecast</h2>
+<p>It is tempting to say that $174,000 remains for nine months. That is money left in the budget, not a prediction of spending. If demand stays high, holding to that figure could mean running out of materials in the autumn.</p>
+<h2>Explain the first quarter</h2>
+<p>At the budget rate, 1,350 units should have cost $24,000 + 1,350 × $30 = $64,500. So $4,500 of the $6,000 overrun comes from higher volume and $1,500 from a higher cost per unit. Actual variable cost was $42,000, or about $31.11 a unit. Our guide to <a href="variance-analysis-price-vs-quantity.html">price and quantity variances</a> can take that rate difference further.</p>
+<h2>Forecast from drivers</h2>
+<p>Ask sales for unit volumes and purchasing for the current rate. Here the rate stays at $31.11.</p>
+<table><thead><tr><th>Quarter</th><th>Units</th><th>Fixed cost</th><th>Variable cost</th><th>Total</th></tr></thead><tbody><tr><td>Q2</td><td>1,350</td><td>$24,000</td><td>$42,000</td><td>$66,000</td></tr><tr><td>Q3</td><td>1,500</td><td>$24,000</td><td>$46,667</td><td>$70,667</td></tr><tr><td>Q4</td><td>1,200</td><td>$24,000</td><td>$37,333</td><td>$61,333</td></tr><tr><td>Q1 next year</td><td>1,200</td><td>$24,000</td><td>$37,333</td><td>$61,333</td></tr></tbody></table>
+<p>The last line keeps four quarters in view. The four forecast quarters total about $259,333.</p>
+<p>For the current year, Q1 actual plus Q2 to Q4 gives $264,000, which is $24,000 above budget. Volume explains $18,000: 600 extra units at $30. Rate explains $6,000: 5,400 units at about $1.11 more each.</p>
+<p>A higher total is not automatically bad. If those 600 units sell at a good margin, profit may improve. Show the revenue forecast beside the cost forecast, and check the funding needed to buy materials before customers pay.</p>
+<h2>Put revenue beside the cost</h2>
+<p>Assume each unit sells for $55. The comparison now looks different.</p>
+<table><thead><tr><th>Full year</th><th>Budget</th><th>Forecast</th></tr></thead><tbody><tr><td>Units</td><td>4,800</td><td>5,400</td></tr><tr><td>Revenue</td><td>$264,000</td><td>$297,000</td></tr><tr><td>Cost</td><td>$240,000</td><td>$264,000</td></tr><tr><td>Profit before tax</td><td>$24,000</td><td>$33,000</td></tr></tbody></table>
+<p>Cost is $24,000 over budget, yet profit is $9,000 higher. Each extra unit adds $25 at the planned cost, so 600 units add $15,000. The higher unit cost takes away $6,000. A manager told only to cut costs back to $240,000 might turn away profitable orders.</p>
+<p>The rate problem still matters. At $55 and $31.11, each unit contributes $23.89 instead of the planned $25. If the variable cost reached $38, the contribution would fall to $17 and the forecast year would need a fresh look at price and supplier. This assumes every unit made is sold at full price. Unsold stock or discounts would change both revenue and cash.</p>
+<h2>Check capacity and step costs</h2>
+<p>The straight-line formula holds only within a normal range. If 1,500 units in Q3 needs overtime or rented space, add that as its own line. The same applies to prices with a known change date; see <a href="cost-escalation-budget.html">budgeting for cost escalation</a>.</p>
+<h2>Show a range for the uncertain quarter</h2>
+<p>Q3 demand may not be 1,500 units. Assume units above 1,500 need overtime costing an extra $8 each.</p>
+<table><thead><tr><th>Q3 case</th><th>Units</th><th>Q3 cost</th><th>Current year total</th></tr></thead><tbody><tr><td>Low</td><td>1,350</td><td>$66,000</td><td>$259,333</td></tr><tr><td>Expected</td><td>1,500</td><td>$70,667</td><td>$264,000</td></tr><tr><td>High</td><td>1,800</td><td>$82,400</td><td>$275,733</td></tr></tbody></table>
+<p>The high case includes $2,400 of overtime. It is $11,733 above the expected case, not simply the average rate times 300 units. Agree now what signal would move you from one case to another, such as confirmed orders at a set date.</p>
+<h2>Report it on one page</h2>
+<p>State the approved budget, the latest forecast, the previous forecast and the reason for the movement. For example: “Full-year cost is now expected at $264,000 against a $240,000 budget. Volume accounts for $18,000 and unit cost for $6,000. We need a decision on the material order by 15 April.”</p>
+<p>Avoid three habits: changing the old budget to match actuals, raising every line by the same percentage, and updating numbers without recording who supplied them. Each makes the next miss harder to explain.</p>
+<h2>Set a routine</h2>
+<ul><li>Close actuals by an agreed date, including goods received but not billed.</li><li>Update only drivers that have new evidence.</li><li>Name one owner for each driver.</li><li>Write a short reason for every large change.</li><li>Save each version without overwriting it.</li></ul>
+<p>Quarterly updates may be enough for a stable business. Monthly updates help when volume or cash moves quickly. Forecast near months in more detail than distant ones.</p>
+<h2>Follow the cash behind the forecast</h2>
+<p>Cost in a quarter is not the same as cash paid in that quarter. Suppose materials are $20 of the $31.11 variable cost and must be paid a month before production. Raising Q3 from 1,350 to 1,500 units then needs $3,000 more for materials, before those extra units are sold.</p>
+<p>If customers pay 30 days after delivery, the money from the higher volume may arrive two months after the materials were bought. Add a line for expected receipts and one for expected payments by month. A year that is profitable in total can still need short-term funding in the busy season.</p>
+<h2>Decide how much detail to keep</h2>
+<p>Forecast only the drivers that can change a decision. Units, material rate and staffing may cover most of the movement, while small stable bills can stay as one monthly figure. More rows mean more updating and more places for stale numbers.</p>
+<p>Test the model each quarter by asking which three inputs moved the total most. If a line never affects a decision, combine it with others. If a large surprise keeps coming from a combined line, separate it again.</p>
+<h2>Learn from the error</h2>
+<p>Suppose Q2 actual cost is $68,200 against a $66,000 forecast. The error is $2,200, or about 3.3% of actual. Record whether units or rate caused it. If forecasts are repeatedly low, ask whether people are reluctant to report bad news, or whether a driver is missing.</p>
+<p>Do not judge a manager only on matching the forecast. That rewards spending up to the number. A useful forecast changes a decision early: order sooner, limit orders, ask for funding or delay a purchase. Write that decision beside the figures, with an owner and a date.</p><h2>Key takeaways</h2><ul><li>Keep the approved budget and show the forecast beside it.</li><li>Build the forecast from drivers such as units and rates.</li><li>Separate volume effects from price effects and check the revenue side.</li></ul><p class="note">General educational information, not professional advice.</p></article><div class="related"><h2 class="sec">Keep reading</h2><div class="grid"><div class="card"><a href="variance-analysis-price-vs-quantity.html"><div class="img" style="background:linear-gradient(135deg,#b45309,#fbbf24)">🔍<span class="tag">Budgeting</span></div><div class="tx"><h3>Variance Analysis: Separating Price Problems From Quantity Problems</h3><p>Split a budget difference into price, usage and scope.</p><div class="meta">Rudiansyah Putra · Updated December 26, 2026 · 4 min read</div></div></a></div><div class="card"><a href="how-to-build-a-cost-budget.html"><div class="img" style="background:linear-gradient(135deg,#b45309,#fbbf24)">📊<span class="tag">Budgeting</span></div><div class="tx"><h3>How to Build a Cost Budget: A Worked Example From Estimate to Control</h3><p>Work packages, contingency, monthly phasing and variance checks.</p><div class="meta">Rudiansyah Putra · Updated December 26, 2026 · 7 min read</div></div></a></div></div></div></main><footer><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="terms.html">Terms of Use</a><a href="editorial-policy.html">Editorial Policy</a><br>© 2026 Cost Budgeting. Educational content only, not financial or professional advice.</footer></body></html>

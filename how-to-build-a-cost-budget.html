@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="alternate icon" href="/favicon.png"><meta name="viewport" content="width=device-width, initial-scale=1"><title>How to Build a Cost Budget: A Worked Example From Estimate to Control | Cost Budgeting</title><meta name="robots" content="index,follow"><meta property="og:type" content="article"><meta property="og:url" content="https://costbudgetting.com/how-to-build-a-cost-budget.html"><meta property="og:image" content="https://costbudgetting.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta property="og:site_name" content="Cost Budgeting"><meta property="og:title" content="How to Build a Cost Budget: A Worked Example From Estimate to Control"><meta property="og:description" content="Work packages, contingency, monthly phasing and variance checks."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E📊%3C/text%3E%3C/svg%3E"><link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet"><meta name="description" content="Work packages, contingency, monthly phasing and variance checks."><link rel="canonical" href="https://costbudgetting.com/how-to-build-a-cost-budget.html"><meta name="google-adsense-account" content="ca-pub-6127904651382365"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6127904651382365" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Build a Cost Budget: A Worked Example From Estimate to Control", "author": {"@type": "Person", "name": "Rudiansyah Putra"}}</script><style>
+:root{--bg:#f4f4f4;--card:#fff;--text:#222;--muted:#666;--line:#e3e3e3;--accent:#c83c00}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--card:#1f1f1f;--text:#eee;--muted:#aaa;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 "Source Sans 3",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{background:var(--accent);position:sticky;top:0;z-index:20}
+.bar{max-width:967px;margin:auto;display:flex;gap:20px;align-items:center;padding:0 16px;height:52px;color:#fff;overflow-x:auto}
+.logo{font-weight:700;font-size:20px;margin-right:auto;white-space:nowrap}
+.bar a{font-weight:600;white-space:nowrap}
+main{max-width:967px;margin:20px auto;padding:0 16px}
+.sec{font-size:18px;margin:0 0 12px;padding-bottom:6px;border-bottom:2px solid var(--line);position:relative}
+.sec::after{content:"";position:absolute;left:0;bottom:-2px;width:60px;height:2px;background:var(--accent)}
+.top{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:16px;margin-bottom:28px}
+@media(max-width:900px){.top{grid-template-columns:1fr}}
+.tr{display:flex;gap:12px;background:var(--card);margin-bottom:10px}
+.th{width:88px;min-height:84px;flex:none;display:grid;place-items:center;font-size:30px;position:relative}
+.num{position:absolute;left:0;bottom:0;background:var(--accent);color:#fff;width:24px;height:24px;text-align:center;font-size:13px;font-weight:700}
+.tr div:last-child{padding:6px 8px 6px 0;font-weight:700;font-size:15px;line-height:1.3}
+.hero,.mini{position:relative;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;overflow:hidden;margin-bottom:10px}
+.hero{min-height:400px}.mini{min-height:195px}
+.em{position:absolute;top:24px;right:24px;font-size:100px;opacity:.9}.mini .em{font-size:36px;top:14px;right:14px}
+.hero h2{font-size:32px;line-height:1.15;margin:10px 0}.mini h3{font-size:18px;line-height:1.25;margin:8px 0}
+.hero p{margin:0 0 8px;font-size:16px;color:#f1f1f1}
+.tag{background:var(--accent);color:#fff;font-size:13px;font-weight:700;padding:1px 10px;width:fit-content;display:inline-block}
+.meta{font-size:13px;color:var(--muted)}.hero .meta,.mini .meta{color:#eee}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-bottom:28px}
+.card{background:var(--card)}
+.img{height:150px;display:grid;place-items:center;font-size:56px;position:relative}
+.img .tag{position:absolute;left:12px;bottom:12px;font-size:12px}
+.tx{padding:12px}.tx h3{font-size:17px;line-height:1.3;margin:0 0 8px}
+.tx p{margin:0 0 8px;font-size:15px;color:var(--muted);line-height:1.5}
+.card:hover h3,.tr:hover,.mini:hover h3,.hero:hover h2{text-decoration:underline}
+.full{background:var(--card);padding:28px;max-width:780px;margin:auto}
+.full h1{font-size:34px;line-height:1.2;margin:10px 0}
+.full h2{font-size:23px;line-height:1.3;margin:28px 0 8px}
+.full .img{height:220px;margin:16px 0}
+.full p,.full li{margin:0 0 1em}
+.full ul,.full ol{padding-left:22px;margin:0 0 1em}
+.full li{margin-bottom:.45em}
+.full a.b,.full p a,.full li a{color:var(--accent);font-weight:700}
+.crumbs{font-size:14px;color:var(--muted)}
+.note{border-left:4px solid var(--accent);padding:8px 14px;background:var(--bg);font-size:14px;color:var(--muted)}
+.related{max-width:780px;margin:28px auto 0}
+.ad{max-width:780px;margin:24px auto}
+.lead{font-size:19px;color:var(--muted)}
+footer{background:#111;color:#bbb;margin-top:40px;padding:28px 16px;text-align:center;font-size:14px}
+footer a{margin:0 10px;color:#fff;white-space:nowrap;line-height:2}
+
+.full table{width:100%;border-collapse:collapse;margin:0 0 1.2em;font-size:15px;display:block;overflow-x:auto}.full th,.full td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.full th{background:var(--bg);font-weight:700}
+</style></head><body><header><div class="bar"><a class="logo" href="index.html">Cost Budgeting</a><a href="cost-basics.html">Cost Basics</a><a href="estimating.html">Estimating</a><a href="budgeting.html">Budgeting</a><a href="about.html">About</a></div></header><main><article class="full"><div class="crumbs"><a class="b" href="index.html">Home</a> › <a class="b" href="budgeting.html">Budgeting</a></div><span class="tag" style="display:block;margin-top:14px">Budgeting</span><h1>How to Build a Cost Budget: A Worked Example From Estimate to Control</h1><div class="meta">By Rudiansyah Putra · Updated December 26, 2026 · 7 min read</div><div class="img" style="background:linear-gradient(135deg,#b45309,#fbbf24)">📊</div>
+<p>Most budgets fail before any money is spent. Someone adds up a few quotes, rounds the total, and calls it a budget. Then a permit takes longer, an old wire needs replacing, and nobody can say whether the overrun is bad luck or bad planning.</p>
+<p>A cost budget is more than a total. It says what the money buys, how uncertain each figure is, what is set aside for trouble, and <em>when</em> the cash will be needed. This guide builds one from start to finish for a hypothetical small café fit-out. All figures are invented to show the method; they are not market prices.</p>
+
+<h2>Estimate, budget and cash flow are different things</h2>
+<ul>
+<li><strong>Estimate:</strong> your best forecast of what a piece of work will cost.</li>
+<li><strong>Budget:</strong> the approved amount, including provisions for risk, that you will be measured against.</li>
+<li><strong>Cash flow:</strong> the dates money actually leaves your account, which deposits and payment terms can shift.</li>
+</ul>
+
+<h2>Step 1: Define the scope, including what is excluded</h2>
+<p>Write one paragraph describing the finished result, then list exclusions. For our café: a 20-seat space, ready to open, in four months. Excluded: rent, opening stock and staff wages. Exclusions matter because an unlisted cost is easily assumed to be “in the budget” by one person and “extra” by another.</p>
+
+<h2>Step 2: Break the work into packages</h2>
+<p>Split the project until each piece can be priced by one method and owned by one person. “Renovation” is too vague to price. “Plumbing and electrical” can be quoted, scheduled and checked. A useful test: if you cannot tell whether a package is finished, split or redefine it.</p>
+
+<h2>Step 3: Estimate each package and record why</h2>
+<p>Use the best evidence available for each line: a written quote, <a href="bottom-up-estimating-bathroom-remodel.html">a unit rate multiplied by a measured quantity</a>, or the actual cost of similar past work. Note the source, the date and the assumptions beside the number. For purchases made later, <a href="cost-escalation-budget.html">date each price and allow for escalation</a>.</p>
+<p>Where a figure is very uncertain, <a href="three-point-estimating.html">use three points</a>: optimistic (O), most likely (M) and pessimistic (P). A common weighted formula is <strong>(O + 4M + P) ÷ 6</strong>. For plumbing and electrical, with O = $10,000, M = $11,500 and P = $16,000, the result is $12,000. It sits above the most likely value because the bad case is further away than the good one.</p>
+<table><thead><tr><th>Work package</th><th>Basis</th><th>Estimate</th></tr></thead><tbody><tr><td>Design and permits</td><td>Quote plus official fees</td><td>$4,500</td></tr><tr><td>Demolition</td><td>Quote</td><td>$3,000</td></tr><tr><td>Plumbing and electrical</td><td>Three-point</td><td>$12,000</td></tr><tr><td>Flooring and walls</td><td>Area × unit rate</td><td>$9,500</td></tr><tr><td>Counter and furniture</td><td>Quotes</td><td>$11,000</td></tr><tr><td>Kitchen equipment</td><td>Supplier list</td><td>$18,000</td></tr><tr><td>Signage and launch</td><td>Past project</td><td>$2,000</td></tr><tr><td><strong>Base estimate</strong></td><td></td><td><strong>$60,000</strong></td></tr></tbody></table>
+
+<h2>Step 4: Size contingency from actual risks</h2>
+<p>Adding “10% just in case” is quick, but it cannot be explained or updated. Instead, list the main risks, then multiply each one’s probability by its cost if it happens.</p>
+<table><thead><tr><th>Risk</th><th>Probability</th><th>Impact</th><th>Expected value</th></tr></thead><tbody><tr><td>Old wiring must be replaced</td><td>40%</td><td>$6,000</td><td>$2,400</td></tr><tr><td>Permit delay</td><td>30%</td><td>$2,000</td><td>$600</td></tr><tr><td>Equipment price rise</td><td>50%</td><td>$1,800</td><td>$900</td></tr><tr><td>Hidden floor damage</td><td>25%</td><td>$3,600</td><td>$900</td></tr><tr><td><strong>Contingency</strong></td><td></td><td></td><td><strong>$4,800</strong></td></tr></tbody></table>
+<p>Expected value is an average, not a guarantee. If the wiring problem happens, it costs $6,000, more than the whole contingency. For a large single risk, decide in advance where the extra would come from, or reduce the uncertainty first, for example by paying for an inspection before signing.</p>
+<p>The base estimate plus contingency is the <strong>cost baseline</strong>: $64,800. Some organizations add a <a href="contingency-vs-management-reserve.html"><strong>management reserve</strong></a> for events nobody listed. At 5% of the baseline that is $3,240, giving total funding of <strong>$68,040</strong>. The 5% is a policy choice for this example, not a rule.</p>
+
+<h2>Step 5: Spread the baseline over time</h2>
+<p>A project can be affordable in total and still run out of cash in month three. Place each package, and its related contingency, in the month you expect to incur it.</p>
+<table><thead><tr><th>Month</th><th>Main work</th><th>Base</th><th>Contingency</th><th>Total</th><th>Cumulative</th></tr></thead><tbody><tr><td>1</td><td>Design, demolition</td><td>$7,500</td><td>$600</td><td>$8,100</td><td>$8,100</td></tr><tr><td>2</td><td>Plumbing, electrical, some flooring</td><td>$15,800</td><td>$3,300</td><td>$19,100</td><td>$27,200</td></tr><tr><td>3</td><td>Flooring, furniture, equipment</td><td>$25,700</td><td>$900</td><td>$26,600</td><td>$53,800</td></tr><tr><td>4</td><td>Equipment, signage</td><td>$11,000</td><td>$0</td><td>$11,000</td><td>$64,800</td></tr></tbody></table>
+<p>Month three is the pressure point. If a supplier asks for a deposit in month two, the cash plan must move earlier even though the budget total stays the same.</p>
+
+<h2>Step 6: Control the budget with three numbers</h2>
+<p>Comparing spending with the plan is not enough. Spending less may simply mean less work was done. <a href="variance-analysis-price-vs-quantity.html">Earned value analysis</a> compares three figures at the same date: Follow our <a href="earned-value-worked-example.html">worked earned value example</a> for the full method.</p>
+<ul>
+<li><strong>Planned value (PV):</strong> budgeted cost of work scheduled by now.</li>
+<li><strong>Earned value (EV):</strong> budgeted cost of work actually completed.</li>
+<li><strong>Actual cost (AC):</strong> what that completed work really cost.</li>
+</ul>
+<p>At the end of month two, PV is $27,200. Suppose the work is 40% complete, so EV = 40% × $64,800 = $25,920, while AC is $28,500.</p>
+<table><thead><tr><th>Measure</th><th>Calculation</th><th>Result</th><th>Meaning</th></tr></thead><tbody><tr><td>Cost variance</td><td>EV − AC</td><td>−$2,580</td><td>Over cost</td></tr><tr><td>Schedule variance</td><td>EV − PV</td><td>−$1,280</td><td>Behind plan</td></tr><tr><td>Cost performance index</td><td>EV ÷ AC</td><td>0.91</td><td>About 91 cents of work per dollar</td></tr><tr><td>Schedule performance index</td><td>EV ÷ PV</td><td>0.95</td><td>About 95% of planned progress</td></tr><tr><td>Forecast at completion</td><td>Budget ÷ CPI</td><td>$71,250</td><td>If the trend continues</td></tr></tbody></table>
+<p>The forecast is $3,210 above total funding, with two months still to go. That is the value of checking early: the owner can still choose less expensive furniture, delay the signage or arrange extra funds. The forecast assumes current cost performance continues. If the overrun came from a one-off event, estimate the remaining work afresh instead.</p>
+
+<h2>Step 7: Control changes to the budget</h2><p>Halfway through, the café owner asks for outdoor seating priced at $3,500. That is new scope, not a risk, so it should not come out of contingency. Write the request down, price it, state its effect on the schedule and ask the person who funds the project to approve or reject it. If approved, the funding rises from $68,040 to $71,540, and the original figure stays on record.</p><table><thead><tr><th>Log field</th><th>Example entry</th></tr></thead><tbody><tr><td>Change</td><td>Add outdoor seating</td></tr><tr><td>Reason</td><td>Owner wants extra capacity</td></tr><tr><td>Cost and time</td><td>$3,500; effect on opening date to be confirmed</td></tr><tr><td>Funding source</td><td>New funds, not contingency</td></tr><tr><td>Decision</td><td>Name, date, approved or rejected</td></tr></tbody></table><h2>Check cash timing against the baseline</h2><p>Suppose the $18,000 equipment order needs a 50% deposit in month two and the balance in month three, instead of being paid in months three and four. The total is unchanged, but cash needed by the end of month two rises from $27,200 to $36,200, assuming all other bills are paid in the month shown. An owner who arranged funds from the baseline alone would be $9,000 short.</p><table><thead><tr><th>End of month</th><th>Budget baseline</th><th>Cash paid out</th></tr></thead><tbody><tr><td>1</td><td>$8,100</td><td>$8,100</td></tr><tr><td>2</td><td>$27,200</td><td>$36,200</td></tr><tr><td>3</td><td>$53,800</td><td>$62,800</td></tr><tr><td>4</td><td>$64,800</td><td>$64,800</td></tr></tbody></table><h2>A one-page monthly report</h2><p>Keep the review short enough that it actually happens: approved budget, spent to date, committed but not yet billed, forecast at completion, contingency remaining with the reason for each release, and one decision needed from the owner. Committed costs matter because a signed purchase order is money you can no longer redirect, even though no invoice has arrived. See how to <a href="committed-costs-budget-tracking.html">track committed costs before invoices arrive</a>.</p><h2>Common mistakes</h2>
+<ul>
+<li><strong>Hiding padding inside each line.</strong> Keep estimates honest and show contingency separately.</li>
+<li><strong>Treating contingency as spare money.</strong> Release it only for a named risk, and record why.</li>
+<li><strong>Forgetting small items</strong> such as taxes, delivery, installation and disposal.</li>
+<li><strong>Overwriting the original budget.</strong> Keep the approved version and log each approved change.</li>
+<li><strong>Judging progress by money spent.</strong> Measure completed work separately.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<p><strong>How much contingency is enough?</strong> It depends on how well the scope is known and what can go wrong. A risk list gives a figure you can defend and revise.</p>
+<p><strong>Does this work for a household project?</strong> Yes. A kitchen remodel or wedding can use the same packages, risk list and monthly plan. A monthly spending check may be enough in place of earned value.</p>
+<p><strong>How often should a budget be reviewed?</strong> Often enough to act on a problem. For a four-month project, every week or two is reasonable.</p>
+
+<h2>Key takeaways</h2>
+<ul>
+<li>Price clearly defined work packages and record the evidence.</li>
+<li>Build contingency from named risks, kept visible.</li>
+<li>Phase the budget over time so cash gaps appear early.</li>
+<li>Compare planned value, earned value and actual cost together.</li>
+</ul>
+<p class="note">General educational information, not financial or professional advice. Figures are hypothetical. Tax, contract and accounting rules vary by location.</p>
+</article><div class="related"><h2 class="sec">Keep reading</h2><div class="grid"><div class="card"><a href="fixed-vs-variable-costs.html"><div class="img" style="background:linear-gradient(135deg,#0f766e,#5eead4)">☕<span class="tag">Cost Basics</span></div><div class="tx"><h3>Fixed, Variable and Semi-Variable Costs: Budgeting When Volume Changes</h3><p>Split mixed costs, find break-even and build a flexible budget.</p><div class="meta">Rudiansyah Putra · Updated December 26, 2026 · 4 min read</div></div></a></div><div class="card"><a href="three-point-estimating.html"><div class="img" style="background:linear-gradient(135deg,#1d4ed8,#60a5fa)">📐<span class="tag">Estimating</span></div><div class="tx"><h3>Three-Point Estimating: How to Budget When Costs Are Uncertain</h3><p>PERT and triangular estimates, spread and combined risk.</p><div class="meta">Rudiansyah Putra · Updated December 26, 2026 · 5 min read</div></div></a></div><div class="card"><a href="contingency-vs-management-reserve.html"><div class="img" style="background:linear-gradient(135deg,#b45309,#fbbf24)">🧾<span class="tag">Budgeting</span></div><div class="tx"><h3>Contingency or Management Reserve? Who Can Spend Each, With a Worked Ledger</h3><p>Approval rules and a running ledger for two kinds of reserve.</p><div class="meta">Rudiansyah Putra · Updated December 26, 2026 · 4 min read</div></div></a></div></div></div></main><footer><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="terms.html">Terms of Use</a><a href="editorial-policy.html">Editorial Policy</a><br>© 2026 Cost Budgeting. Educational content only, not financial or professional advice.</footer></body></html>
